@@ -1,1 +1,1 @@
-Welcome to the WP-EUP Wiki!
+Welcome to the WP-EUD Wiki!
